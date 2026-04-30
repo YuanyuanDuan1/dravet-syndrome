@@ -1,0 +1,1724 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d29" for="edge" attr.name="rhea_id" attr.type="double" />
+  <key id="d28" for="edge" attr.name="interaction_type" attr.type="string" />
+  <key id="d27" for="edge" attr.name="el" attr.type="string" />
+  <key id="d26" for="edge" attr.name="ei" attr.type="double" />
+  <key id="d25" for="edge" attr.name="score" attr.type="double" />
+  <key id="d24" for="edge" attr.name="labels" attr.type="string" />
+  <key id="d23" for="edge" attr.name="confidence_level_id" attr.type="string" />
+  <key id="d22" for="edge" attr.name="confidence_level_name" attr.type="string" />
+  <key id="d21" for="edge" attr.name="developmental_stage_id" attr.type="string" />
+  <key id="d20" for="edge" attr.name="developmental_stage_name" attr.type="string" />
+  <key id="d19" for="edge" attr.name="expression_level" attr.type="double" />
+  <key id="d18" for="edge" attr.name="datasource" attr.type="string" />
+  <key id="d17" for="edge" attr.name="label" attr.type="string" />
+  <key id="d16" for="node" attr.name="gene_counts" attr.type="long" />
+  <key id="d15" for="node" attr.name="HPO" attr.type="string" />
+  <key id="d14" for="node" attr.name="disease_type" attr.type="string" />
+  <key id="d13" for="node" attr.name="UMLS" attr.type="string" />
+  <key id="d12" for="node" attr.name="MESH" attr.type="string" />
+  <key id="d11" for="node" attr.name="DO" attr.type="string" />
+  <key id="d10" for="node" attr.name="EFO" attr.type="string" />
+  <key id="d9" for="node" attr.name="ORDO" attr.type="string" />
+  <key id="d8" for="node" attr.name="MONDO" attr.type="string" />
+  <key id="d7" for="node" attr.name="OMIM" attr.type="string" />
+  <key id="d6" for="node" attr.name="NCI" attr.type="string" />
+  <key id="d5" for="node" attr.name="UBERON" attr.type="string" />
+  <key id="d4" for="node" attr.name="Ensembl" attr.type="string" />
+  <key id="d3" for="node" attr.name="labels" attr.type="string" />
+  <key id="d2" for="node" attr.name="id" attr.type="string" />
+  <key id="d1" for="node" attr.name="name" attr.type="string" />
+  <key id="d0" for="node" attr.name="datasource" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="6323">
+      <data key="d0">BridgeDB</data>
+      <data key="d1">Entrez Gene:6323</data>
+      <data key="d2">Ensembl:ENSG00000144285</data>
+      <data key="d3">Gene</data>
+      <data key="d4">ENSG00000144285</data>
+    </node>
+    <node id="UBERON_0000178">
+      <data key="d0">Bgee</data>
+      <data key="d1">blood</data>
+      <data key="d2">UBERON:0000178</data>
+      <data key="d5">0000178</data>
+      <data key="d3">Anatomical Entity</data>
+    </node>
+    <node id="UBERON_0000955">
+      <data key="d0">Bgee</data>
+      <data key="d1">brain</data>
+      <data key="d2">UBERON:0000955</data>
+      <data key="d5">0000955</data>
+      <data key="d3">Anatomical Entity</data>
+    </node>
+    <node id="UBERON_0004535">
+      <data key="d0">Bgee</data>
+      <data key="d1">cardiovascular system</data>
+      <data key="d2">UBERON:0004535</data>
+      <data key="d5">0004535</data>
+      <data key="d3">Anatomical Entity</data>
+    </node>
+    <node id="UBERON_0001007">
+      <data key="d0">Bgee</data>
+      <data key="d1">digestive system</data>
+      <data key="d2">UBERON:0001007</data>
+      <data key="d5">0001007</data>
+      <data key="d3">Anatomical Entity</data>
+    </node>
+    <node id="UBERON_0000948">
+      <data key="d0">Bgee</data>
+      <data key="d1">heart</data>
+      <data key="d2">UBERON:0000948</data>
+      <data key="d5">0000948</data>
+      <data key="d3">Anatomical Entity</data>
+    </node>
+    <node id="UBERON_0005057">
+      <data key="d0">Bgee</data>
+      <data key="d1">immune organ</data>
+      <data key="d2">UBERON:0005057</data>
+      <data key="d5">0005057</data>
+      <data key="d3">Anatomical Entity</data>
+    </node>
+    <node id="UBERON_0002113">
+      <data key="d0">Bgee</data>
+      <data key="d1">kidney</data>
+      <data key="d2">UBERON:0002113</data>
+      <data key="d5">0002113</data>
+      <data key="d3">Anatomical Entity</data>
+    </node>
+    <node id="UBERON_0002107">
+      <data key="d0">Bgee</data>
+      <data key="d1">liver</data>
+      <data key="d2">UBERON:0002107</data>
+      <data key="d5">0002107</data>
+      <data key="d3">Anatomical Entity</data>
+    </node>
+    <node id="UBERON_0002048">
+      <data key="d0">Bgee</data>
+      <data key="d1">lung</data>
+      <data key="d2">UBERON:0002048</data>
+      <data key="d5">0002048</data>
+      <data key="d3">Anatomical Entity</data>
+    </node>
+    <node id="UBERON_0001016">
+      <data key="d0">Bgee</data>
+      <data key="d1">nervous system</data>
+      <data key="d2">UBERON:0001016</data>
+      <data key="d5">0001016</data>
+      <data key="d3">Anatomical Entity</data>
+    </node>
+    <node id="UBERON_0001264">
+      <data key="d0">Bgee</data>
+      <data key="d1">pancreas</data>
+      <data key="d2">UBERON:0001264</data>
+      <data key="d5">0001264</data>
+      <data key="d3">Anatomical Entity</data>
+    </node>
+    <node id="UBERON_0001987">
+      <data key="d0">Bgee</data>
+      <data key="d1">placenta</data>
+      <data key="d2">UBERON:0001987</data>
+      <data key="d5">0001987</data>
+      <data key="d3">Anatomical Entity</data>
+    </node>
+    <node id="UBERON_0000990">
+      <data key="d0">Bgee</data>
+      <data key="d1">reproductive system</data>
+      <data key="d2">UBERON:0000990</data>
+      <data key="d5">0000990</data>
+      <data key="d3">Anatomical Entity</data>
+    </node>
+    <node id="UBERON_0001004">
+      <data key="d0">Bgee</data>
+      <data key="d1">respiratory system</data>
+      <data key="d2">UBERON:0001004</data>
+      <data key="d5">0001004</data>
+      <data key="d3">Anatomical Entity</data>
+    </node>
+    <node id="UMLS:C0751122">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Infantile Severe Myoclonic Epilepsy</data>
+      <data key="d2">UMLS:C0751122</data>
+      <data key="d6">NCI:C116573, NCI:C147071</data>
+      <data key="d7">MIM:607208, MIM:182389</data>
+      <data key="d8">MONDO:0100079, MONDO:0100135</data>
+      <data key="d9">ORDO:33069</data>
+      <data key="d10">EFO:1001900</data>
+      <data key="d11">DOID:0080422, DOID:308</data>
+      <data key="d12">MESH:D004831</data>
+      <data key="d13">UMLS:C0751122</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C3502809">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Generalized Epilepsy with Febrile Seizures Plus</data>
+      <data key="d2">UMLS:C3502809</data>
+      <data key="d6">NCI:C122811</data>
+      <data key="d8">MONDO:0018214</data>
+      <data key="d9">ORDO:36387</data>
+      <data key="d11">DOID:0060170</data>
+      <data key="d12">MESH:C565808</data>
+      <data key="d13">UMLS:C3502809</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0014544">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Epilepsy</data>
+      <data key="d2">UMLS:C0014544</data>
+      <data key="d15">HPO:HP:0001250</data>
+      <data key="d6">NCI:C3020</data>
+      <data key="d8">MONDO:0005027</data>
+      <data key="d10">EFO:0000474</data>
+      <data key="d11">DOID:1826</data>
+      <data key="d12">MESH:D004827</data>
+      <data key="d13">UMLS:C0014544</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0009952">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Febrile Convulsions</data>
+      <data key="d2">UMLS:C0009952</data>
+      <data key="d15">HPO:HP:0002373</data>
+      <data key="d6">NCI:C116503</data>
+      <data key="d12">MESH:D003294</data>
+      <data key="d13">UMLS:C0009952</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C1858673">
+      <data key="d0">DISGENET</data>
+      <data key="d1">GENERALIZED EPILEPSY WITH FEBRILE SEIZURES PLUS, TYPE 2</data>
+      <data key="d2">UMLS:C1858673</data>
+      <data key="d7">MIM:604403, MIM:182389</data>
+      <data key="d8">MONDO:0011461</data>
+      <data key="d11">DOID:0111294</data>
+      <data key="d12">MESH:C565810</data>
+      <data key="d13">UMLS:C1858673</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0036572">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Seizures</data>
+      <data key="d2">UMLS:C0036572</data>
+      <data key="d15">HPO:HP:0001250</data>
+      <data key="d6">NCI:C2962</data>
+      <data key="d8">MONDO:0001386</data>
+      <data key="d10">EFO:0009853</data>
+      <data key="d11">DOID:11832</data>
+      <data key="d12">MESH:D012640</data>
+      <data key="d13">UMLS:C0036572</data>
+      <data key="d14">[phenotype]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C1864987">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Migraine, Familial Hemiplegic, 3</data>
+      <data key="d2">UMLS:C1864987</data>
+      <data key="d6">NCI:C205634</data>
+      <data key="d7">MIM:609634, MIM:182389</data>
+      <data key="d8">MONDO:0012320</data>
+      <data key="d11">DOID:0111183</data>
+      <data key="d12">MESH:C566500</data>
+      <data key="d13">UMLS:C1864987</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C5779964">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Developmental and epileptic encephalopathy</data>
+      <data key="d2">UMLS:C5779964</data>
+      <data key="d6">NCI:C122814</data>
+      <data key="d8">MONDO:0100062, MONDO:0100620</data>
+      <data key="d13">UMLS:C5779964</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0338484">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Familial hemiplegic migraine</data>
+      <data key="d2">UMLS:C0338484</data>
+      <data key="d6">NCI:C117009</data>
+      <data key="d8">MONDO:0005475, MONDO:0000700</data>
+      <data key="d11">DOID:10024</data>
+      <data key="d12">MESH:D020325</data>
+      <data key="d13">UMLS:C0338484</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C1510586">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Autism Spectrum Disorders</data>
+      <data key="d2">UMLS:C1510586</data>
+      <data key="d15">HPO:HP:0000729</data>
+      <data key="d6">NCI:C88412</data>
+      <data key="d7">MIM:209850</data>
+      <data key="d8">MONDO:0005258, MONDO:0005260</data>
+      <data key="d10">EFO:0003756, EFO:0003758</data>
+      <data key="d11">DOID:0060041, DOID:12849</data>
+      <data key="d12">MESH:D000067877</data>
+      <data key="d13">UMLS:C1510586</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0014550">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Myoclonic Epilepsy</data>
+      <data key="d2">UMLS:C0014550</data>
+      <data key="d8">MONDO:0100577, MONDO:0800491</data>
+      <data key="d10">EFO:1001900</data>
+      <data key="d11">DOID:308</data>
+      <data key="d12">MESH:D004831</data>
+      <data key="d13">UMLS:C0014550</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0543888">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Epileptic encephalopathy</data>
+      <data key="d2">UMLS:C0543888</data>
+      <data key="d15">HPO:HP:0200134</data>
+      <data key="d13">UMLS:C0543888</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0270862">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Hemiplegic migraine</data>
+      <data key="d2">UMLS:C0270862</data>
+      <data key="d8">MONDO:0018925</data>
+      <data key="d9">ORDO:569</data>
+      <data key="d11">DOID:0060178</data>
+      <data key="d13">UMLS:C0270862</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C1535926">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Neurodevelopmental Disorders</data>
+      <data key="d2">UMLS:C1535926</data>
+      <data key="d6">NCI:C89338</data>
+      <data key="d8">MONDO:0700092</data>
+      <data key="d10">EFO:0010642</data>
+      <data key="d12">MESH:D065886</data>
+      <data key="d13">UMLS:C1535926</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0238111">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Lennox-Gastaut syndrome</data>
+      <data key="d2">UMLS:C0238111</data>
+      <data key="d6">NCI:C84816</data>
+      <data key="d8">MONDO:0016532</data>
+      <data key="d9">ORDO:2382</data>
+      <data key="d11">DOID:0050561</data>
+      <data key="d12">MESH:D065768</data>
+      <data key="d13">UMLS:C0238111</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C5543353">
+      <data key="d0">DISGENET</data>
+      <data key="d1">DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 6B</data>
+      <data key="d2">UMLS:C5543353</data>
+      <data key="d7">MIM:619317, MIM:182389</data>
+      <data key="d8">MONDO:0030268</data>
+      <data key="d11">DOID:0070379</data>
+      <data key="d13">UMLS:C5543353</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C3714756">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Intellectual Disability</data>
+      <data key="d2">UMLS:C3714756</data>
+      <data key="d15">HPO:HP:0001249</data>
+      <data key="d6">NCI:C97250</data>
+      <data key="d8">MONDO:0001071</data>
+      <data key="d11">DOID:1059, DOID:8927</data>
+      <data key="d12">MESH:D008607</data>
+      <data key="d13">UMLS:C3714756</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0557874">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Global developmental delay</data>
+      <data key="d2">UMLS:C0557874</data>
+      <data key="d15">HPO:HP:0001263</data>
+      <data key="d13">UMLS:C0557874</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0004352">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Autistic Disorder</data>
+      <data key="d2">UMLS:C0004352</data>
+      <data key="d15">HPO:HP:0000717</data>
+      <data key="d6">NCI:C97161</data>
+      <data key="d7">MIM:209850</data>
+      <data key="d8">MONDO:0005260, MONDO:0020836</data>
+      <data key="d9">ORDO:106</data>
+      <data key="d10">EFO:0003756, EFO:0003758</data>
+      <data key="d11">DOID:12849</data>
+      <data key="d12">MESH:D001321</data>
+      <data key="d13">UMLS:C0004352</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0494475">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Tonic-Clonic Seizures</data>
+      <data key="d2">UMLS:C0494475</data>
+      <data key="d15">HPO:HP:0002069</data>
+      <data key="d6">NCI:C50574</data>
+      <data key="d8">MONDO:0001386</data>
+      <data key="d11">DOID:11832</data>
+      <data key="d12">MESH:D012640</data>
+      <data key="d13">UMLS:C0494475</data>
+      <data key="d14">[phenotype]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C4316903">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Absence Seizures</data>
+      <data key="d2">UMLS:C4316903</data>
+      <data key="d15">HPO:HP:0002121</data>
+      <data key="d6">NCI:C50436</data>
+      <data key="d8">MONDO:0001386</data>
+      <data key="d11">DOID:11832</data>
+      <data key="d12">MESH:D012640</data>
+      <data key="d13">UMLS:C4316903</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C4518639">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Epilepsy of infancy with migrating focal seizures</data>
+      <data key="d2">UMLS:C4518639</data>
+      <data key="d6">NCI:C125387</data>
+      <data key="d8">MONDO:0017385, MONDO:0100025</data>
+      <data key="d9">ORDO:293181</data>
+      <data key="d13">UMLS:C4518639</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0751495">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Seizures, Focal</data>
+      <data key="d2">UMLS:C0751495</data>
+      <data key="d15">HPO:HP:0007359</data>
+      <data key="d6">NCI:C50689</data>
+      <data key="d8">MONDO:0001386</data>
+      <data key="d11">DOID:11832</data>
+      <data key="d12">MESH:D012640</data>
+      <data key="d13">UMLS:C0751495</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0393702">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Myoclonic Astatic Epilepsy</data>
+      <data key="d2">UMLS:C0393702</data>
+      <data key="d15">HPO:HP:0011170</data>
+      <data key="d6">NCI:C165674</data>
+      <data key="d7">MIM:616421, MIM:137165</data>
+      <data key="d8">MONDO:0014633</data>
+      <data key="d9">ORDO:1942</data>
+      <data key="d10">EFO:1001900</data>
+      <data key="d11">DOID:0060475, DOID:308</data>
+      <data key="d12">MESH:D004831</data>
+      <data key="d13">UMLS:C0393702</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0026650">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Movement Disorders</data>
+      <data key="d2">UMLS:C0026650</data>
+      <data key="d15">HPO:HP:0100022</data>
+      <data key="d6">NCI:C116757</data>
+      <data key="d8">MONDO:0005395</data>
+      <data key="d10">EFO:0004280</data>
+      <data key="d11">DOID:480</data>
+      <data key="d12">MESH:D009069</data>
+      <data key="d13">UMLS:C0026650</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0037769">
+      <data key="d0">DISGENET</data>
+      <data key="d1">West Syndrome</data>
+      <data key="d2">UMLS:C0037769</data>
+      <data key="d15">HPO:HP:0011097</data>
+      <data key="d6">NCI:C84788</data>
+      <data key="d8">MONDO:0018097</data>
+      <data key="d9">ORDO:3451</data>
+      <data key="d10">EFO:1000643</data>
+      <data key="d11">DOID:0050562</data>
+      <data key="d12">MESH:D013036</data>
+      <data key="d13">UMLS:C0037769</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0393706">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Early infantile epileptic encephalopathy with suppression bursts</data>
+      <data key="d2">UMLS:C0393706</data>
+      <data key="d6">NCI:C116552</data>
+      <data key="d8">MONDO:0800491</data>
+      <data key="d9">ORDO:1934</data>
+      <data key="d11">DOID:0050709</data>
+      <data key="d13">UMLS:C0393706</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0003886">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Arthrogryposis</data>
+      <data key="d2">UMLS:C0003886</data>
+      <data key="d6">NCI:C84572</data>
+      <data key="d8">MONDO:0008779, MONDO:0015225</data>
+      <data key="d9">ORDO:109007</data>
+      <data key="d10">EFO:0003857</data>
+      <data key="d13">UMLS:C0003886</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C2349453">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Familial migraine</data>
+      <data key="d2">UMLS:C2349453</data>
+      <data key="d8">MONDO:0018925</data>
+      <data key="d13">UMLS:C2349453</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0014548">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Epilepsy, Generalized</data>
+      <data key="d2">UMLS:C0014548</data>
+      <data key="d6">NCI:C3021</data>
+      <data key="d8">MONDO:0005579, MONDO:0100574</data>
+      <data key="d10">EFO:0005917</data>
+      <data key="d11">DOID:1827</data>
+      <data key="d12">MESH:D004829</data>
+      <data key="d13">UMLS:C0014548</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0038644">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Sudden infant death syndrome</data>
+      <data key="d2">UMLS:C0038644</data>
+      <data key="d6">NCI:C85173</data>
+      <data key="d7">MIM:272120, MIM:516000, MIM:600163, MIM:590050</data>
+      <data key="d10">EFO:0005303</data>
+      <data key="d11">DOID:9007</data>
+      <data key="d12">MESH:D013398</data>
+      <data key="d13">UMLS:C0038644</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C4551563">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Microcephaly (physical finding)</data>
+      <data key="d2">UMLS:C4551563</data>
+      <data key="d15">HPO:HP:0000252</data>
+      <data key="d8">MONDO:0001149</data>
+      <data key="d13">UMLS:C4551563</data>
+      <data key="d14">[phenotype]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C3496069">
+      <data key="d0">DISGENET</data>
+      <data key="d1">cocaine use</data>
+      <data key="d2">UMLS:C3496069</data>
+      <data key="d13">UMLS:C3496069</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0025362">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Mental Retardation</data>
+      <data key="d2">UMLS:C0025362</data>
+      <data key="d15">HPO:HP:0001249</data>
+      <data key="d6">NCI:C84392</data>
+      <data key="d8">MONDO:0001071</data>
+      <data key="d11">DOID:1059, DOID:8927</data>
+      <data key="d13">UMLS:C0025362</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C3463992">
+      <data key="d0">DISGENET</data>
+      <data key="d1">EPILEPTIC ENCEPHALOPATHY, EARLY INFANTILE, 1</data>
+      <data key="d2">UMLS:C3463992</data>
+      <data key="d6">NCI:C179866</data>
+      <data key="d7">MIM:308350, MIM:300382</data>
+      <data key="d8">MONDO:0100062, MONDO:0010632, MONDO:0018226</data>
+      <data key="d9">ORDO:364063</data>
+      <data key="d11">DOID:0080468</data>
+      <data key="d12">MESH:C567924</data>
+      <data key="d13">UMLS:C3463992</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0043094">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Weight Gain</data>
+      <data key="d2">UMLS:C0043094</data>
+      <data key="d15">HPO:HP:0004324</data>
+      <data key="d6">NCI:C62754</data>
+      <data key="d12">MESH:D015430</data>
+      <data key="d13">UMLS:C0043094</data>
+      <data key="d14">[phenotype]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0376532">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Epilepsy, Rolandic</data>
+      <data key="d2">UMLS:C0376532</data>
+      <data key="d8">MONDO:0007295</data>
+      <data key="d9">ORDO:1945</data>
+      <data key="d11">DOID:3329</data>
+      <data key="d12">MESH:D019305</data>
+      <data key="d13">UMLS:C0376532</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C1306587">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Acute encephalopathy</data>
+      <data key="d2">UMLS:C1306587</data>
+      <data key="d15">HPO:HP:0006846</data>
+      <data key="d6">NCI:C122815</data>
+      <data key="d13">UMLS:C1306587</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0270834">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Focal onset impaired awareness epileptic seizure</data>
+      <data key="d2">UMLS:C0270834</data>
+      <data key="d15">HPO:HP:0002384</data>
+      <data key="d13">UMLS:C0270834</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0028754">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Obesity</data>
+      <data key="d2">UMLS:C0028754</data>
+      <data key="d15">HPO:HP:0001513</data>
+      <data key="d6">NCI:C159658, NCI:C3283</data>
+      <data key="d7">MIM:601665</data>
+      <data key="d8">MONDO:0011122, MONDO:0019182</data>
+      <data key="d10">EFO:0001073</data>
+      <data key="d11">DOID:9970</data>
+      <data key="d12">MESH:D009765</data>
+      <data key="d13">UMLS:C0028754</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C2751756">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Febrile Convulsions, Familial, 3a</data>
+      <data key="d2">UMLS:C2751756</data>
+      <data key="d6">NCI:C176016</data>
+      <data key="d7">MIM:604403, MIM:182389</data>
+      <data key="d8">MONDO:0800329</data>
+      <data key="d12">MESH:C567820</data>
+      <data key="d13">UMLS:C2751756</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0751651">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Mitochondrial Diseases</data>
+      <data key="d2">UMLS:C0751651</data>
+      <data key="d8">MONDO:0004069, MONDO:0044970</data>
+      <data key="d9">ORDO:68380</data>
+      <data key="d11">DOID:699, DOID:700</data>
+      <data key="d12">MESH:D028361</data>
+      <data key="d13">UMLS:C0751651</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C5568766">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Non-specific syndromic intellectual disability</data>
+      <data key="d2">UMLS:C5568766</data>
+      <data key="d8">MONDO:0957787, MONDO:0100038</data>
+      <data key="d9">ORDO:528084</data>
+      <data key="d11">DOID:0070653</data>
+      <data key="d13">UMLS:C5568766</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0270824">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Visual seizure</data>
+      <data key="d2">UMLS:C0270824</data>
+      <data key="d6">NCI:C3980</data>
+      <data key="d8">MONDO:0001386</data>
+      <data key="d11">DOID:11832</data>
+      <data key="d12">MESH:D012640</data>
+      <data key="d13">UMLS:C0270824</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C1859368">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Camptodactyly of 2nd-5th fingers</data>
+      <data key="d2">UMLS:C1859368</data>
+      <data key="d15">HPO:HP:0001215</data>
+      <data key="d13">UMLS:C1859368</data>
+      <data key="d14">[phenotype]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0265210">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Weaver syndrome</data>
+      <data key="d2">UMLS:C0265210</data>
+      <data key="d6">NCI:C125599</data>
+      <data key="d7">MIM:277590, MIM:601573</data>
+      <data key="d8">MONDO:0010193, MONDO:0013038</data>
+      <data key="d9">ORDO:3447</data>
+      <data key="d11">DOID:0060476, DOID:0080351, DOID:14731, DOID:14748, DOID:5572</data>
+      <data key="d12">MESH:C536687</data>
+      <data key="d13">UMLS:C0265210</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0409355">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Flexion contracture of the knee</data>
+      <data key="d2">UMLS:C0409355</data>
+      <data key="d15">HPO:HP:0006380</data>
+      <data key="d13">UMLS:C0409355</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0332878">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Congenital joint contractures</data>
+      <data key="d2">UMLS:C0332878</data>
+      <data key="d15">HPO:HP:0002803</data>
+      <data key="d8">MONDO:0022823</data>
+      <data key="d13">UMLS:C0332878</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0409354">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Flexion contracture of hip</data>
+      <data key="d2">UMLS:C0409354</data>
+      <data key="d15">HPO:HP:0003273</data>
+      <data key="d13">UMLS:C0409354</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C4551485">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Clinodactyly</data>
+      <data key="d2">UMLS:C4551485</data>
+      <data key="d15">HPO:HP:0030084</data>
+      <data key="d13">UMLS:C4551485</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C1851897">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Earlobe crease</data>
+      <data key="d2">UMLS:C1851897</data>
+      <data key="d15">HPO:HP:0009908</data>
+      <data key="d7">MIM:128950</data>
+      <data key="d13">UMLS:C1851897</data>
+      <data key="d14">[phenotype]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C2349454">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Sporadic migraine</data>
+      <data key="d2">UMLS:C2349454</data>
+      <data key="d8">MONDO:0018925</data>
+      <data key="d13">UMLS:C2349454</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C2349449">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Hemiplegic migraine, without mention of intractable migraine without mention of status migrainosus</data>
+      <data key="d2">UMLS:C2349449</data>
+      <data key="d8">MONDO:0018925</data>
+      <data key="d13">UMLS:C2349449</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C5680057">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Non-specific early-onset epileptic encephalopathy</data>
+      <data key="d2">UMLS:C5680057</data>
+      <data key="d8">MONDO:0018614</data>
+      <data key="d9">ORDO:442835</data>
+      <data key="d13">UMLS:C5680057</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C3827273">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Sudden Unexplained Death in Childhood</data>
+      <data key="d2">UMLS:C3827273</data>
+      <data key="d6">NCI:C111854</data>
+      <data key="d8">MONDO:1010117</data>
+      <data key="d13">UMLS:C3827273</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C0026106">
+      <data key="d0">DISGENET</data>
+      <data key="d1">Mild intellectual disability</data>
+      <data key="d2">UMLS:C0026106</data>
+      <data key="d15">HPO:HP:0001256</data>
+      <data key="d13">UMLS:C0026106</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C5193113">
+      <data key="d0">DISGENET</data>
+      <data key="d1">EPILEPTIC ENCEPHALOPATHY, EARLY INFANTILE, 76</data>
+      <data key="d2">UMLS:C5193113</data>
+      <data key="d6">NCI:C179296</data>
+      <data key="d7">MIM:618468, MIM:612458</data>
+      <data key="d8">MONDO:0032768</data>
+      <data key="d11">DOID:0112212</data>
+      <data key="d13">UMLS:C5193113</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="UMLS:C1858672">
+      <data key="d0">DISGENET</data>
+      <data key="d1">GENERALIZED EPILEPSY WITH FEBRILE SEIZURES PLUS, TYPE 1</data>
+      <data key="d2">UMLS:C1858672</data>
+      <data key="d7">MIM:604233, MIM:600235</data>
+      <data key="d8">MONDO:0011416, MONDO:0018214</data>
+      <data key="d9">ORDO:36387</data>
+      <data key="d11">DOID:0111302</data>
+      <data key="d12">MESH:C565809</data>
+      <data key="d13">UMLS:C1858672</data>
+      <data key="d14">[disease]</data>
+      <data key="d3">Disease</data>
+    </node>
+    <node id="Reactome:R-HSA-5576892">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">Phase 0 - rapid depolarisation</data>
+      <data key="d2">Reactome:R-HSA-5576892</data>
+      <data key="d3">Pathway</data>
+    </node>
+    <node id="Reactome:R-HSA-445095">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">Interaction between L1 and Ankyrins</data>
+      <data key="d2">Reactome:R-HSA-445095</data>
+      <data key="d3">Pathway</data>
+    </node>
+    <node id="GO:0086002">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">cardiac muscle cell action potential involved in contraction</data>
+      <data key="d2">GO:0086002</data>
+      <data key="d3">Biological Process</data>
+    </node>
+    <node id="GO:0006814">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">sodium ion transport</data>
+      <data key="d2">GO:0006814</data>
+      <data key="d3">Biological Process</data>
+    </node>
+    <node id="GO:0005886">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">plasma membrane</data>
+      <data key="d2">GO:0005886</data>
+      <data key="d3">Cellular Component</data>
+    </node>
+    <node id="GO:0005248">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">voltage-gated sodium channel activity</data>
+      <data key="d2">GO:0005248</data>
+      <data key="d3">Molecular Function</data>
+    </node>
+    <node id="GO:0030018">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">Z disc</data>
+      <data key="d2">GO:0030018</data>
+      <data key="d3">Cellular Component</data>
+    </node>
+    <node id="GO:0001508">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">action potential</data>
+      <data key="d2">GO:0001508</data>
+      <data key="d3">Biological Process</data>
+    </node>
+    <node id="GO:0005216">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">monoatomic ion channel activity</data>
+      <data key="d2">GO:0005216</data>
+      <data key="d3">Molecular Function</data>
+    </node>
+    <node id="GO:0086010">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">membrane depolarization during action potential</data>
+      <data key="d2">GO:0086010</data>
+      <data key="d3">Biological Process</data>
+    </node>
+    <node id="GO:0050966">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">detection of mechanical stimulus involved in sensory perception of pain</data>
+      <data key="d2">GO:0050966</data>
+      <data key="d3">Biological Process</data>
+    </node>
+    <node id="GO:0030424">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">axon</data>
+      <data key="d2">GO:0030424</data>
+      <data key="d3">Cellular Component</data>
+    </node>
+    <node id="GO:0099508">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">voltage-gated monoatomic ion channel activity involved in regulation of presynaptic membrane potential</data>
+      <data key="d2">GO:0099508</data>
+      <data key="d3">Molecular Function</data>
+    </node>
+    <node id="GO:0033268">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">node of Ranvier</data>
+      <data key="d2">GO:0033268</data>
+      <data key="d3">Cellular Component</data>
+    </node>
+    <node id="GO:0001518">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">voltage-gated sodium channel complex</data>
+      <data key="d2">GO:0001518</data>
+      <data key="d3">Cellular Component</data>
+    </node>
+    <node id="GO:0016020">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">membrane</data>
+      <data key="d2">GO:0016020</data>
+      <data key="d3">Cellular Component</data>
+    </node>
+    <node id="GO:0014704">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">intercalated disc</data>
+      <data key="d2">GO:0014704</data>
+      <data key="d3">Cellular Component</data>
+    </node>
+    <node id="GO:0005261">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">monoatomic cation channel activity</data>
+      <data key="d2">GO:0005261</data>
+      <data key="d3">Molecular Function</data>
+    </node>
+    <node id="GO:0030315">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">T-tubule</data>
+      <data key="d2">GO:0030315</data>
+      <data key="d3">Cellular Component</data>
+    </node>
+    <node id="GO:0006811">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">monoatomic ion transport</data>
+      <data key="d2">GO:0006811</data>
+      <data key="d3">Biological Process</data>
+    </node>
+    <node id="GO:0043025">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">neuronal cell body</data>
+      <data key="d2">GO:0043025</data>
+      <data key="d3">Cellular Component</data>
+    </node>
+    <node id="GO:0035725">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">sodium ion transmembrane transport</data>
+      <data key="d2">GO:0035725</data>
+      <data key="d3">Biological Process</data>
+    </node>
+    <node id="GO:0099505">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">regulation of presynaptic membrane potential</data>
+      <data key="d2">GO:0099505</data>
+      <data key="d3">Biological Process</data>
+    </node>
+    <node id="GO:0034706">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">sodium channel complex</data>
+      <data key="d2">GO:0034706</data>
+      <data key="d3">Cellular Component</data>
+    </node>
+    <node id="GO:0055085">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">transmembrane transport</data>
+      <data key="d2">GO:0055085</data>
+      <data key="d3">Biological Process</data>
+    </node>
+    <node id="GO:0043194">
+      <data key="d0">OpenTargets</data>
+      <data key="d1">axon initial segment</data>
+      <data key="d2">GO:0043194</data>
+      <data key="d3">Cellular Component</data>
+    </node>
+    <node id="WP:WP5598">
+      <data key="d0">WikiPathways</data>
+      <data key="d1">Sodium channel in epilepsy</data>
+      <data key="d2">WP:WP5598</data>
+      <data key="d3">Pathway</data>
+      <data key="d16">37</data>
+    </node>
+    <node id="WP:WP5200">
+      <data key="d0">WikiPathways</data>
+      <data key="d1">Dravet syndrome</data>
+      <data key="d2">WP:WP5200</data>
+      <data key="d3">Pathway</data>
+      <data key="d16">6</data>
+    </node>
+    <node id="WP:WP4312">
+      <data key="d0">WikiPathways</data>
+      <data key="d1">Rett syndrome</data>
+      <data key="d2">WP:WP4312</data>
+      <data key="d3">Pathway</data>
+      <data key="d16">49</data>
+    </node>
+    <node id="NCBIGene:6323">
+      <data key="d0">WikiPathways</data>
+      <data key="d1">Sodium channel in epilepsy</data>
+      <data key="d2">NCBIGene:6323</data>
+      <data key="d3">Pathway</data>
+    </node>
+    <edge source="6323" target="UBERON_0000178" id="0">
+      <data key="d17">expressed_by</data>
+      <data key="d18">Bgee</data>
+      <data key="d19">42.18981</data>
+      <data key="d20">life cycle</data>
+      <data key="d21">UBERON:0000104</data>
+      <data key="d22">high confidence level</data>
+      <data key="d23">CIO:0000029</data>
+      <data key="d24">expressed_by</data>
+    </edge>
+    <edge source="6323" target="UBERON_0000955" id="0">
+      <data key="d17">expressed_by</data>
+      <data key="d18">Bgee</data>
+      <data key="d19">79.44108</data>
+      <data key="d20">life cycle</data>
+      <data key="d21">UBERON:0000104</data>
+      <data key="d22">high confidence level</data>
+      <data key="d23">CIO:0000029</data>
+      <data key="d24">expressed_by</data>
+    </edge>
+    <edge source="6323" target="UBERON_0004535" id="0">
+      <data key="d17">expressed_by</data>
+      <data key="d18">Bgee</data>
+      <data key="d19">38.73122</data>
+      <data key="d20">life cycle</data>
+      <data key="d21">UBERON:0000104</data>
+      <data key="d22">high confidence level</data>
+      <data key="d23">CIO:0000029</data>
+      <data key="d24">expressed_by</data>
+    </edge>
+    <edge source="6323" target="UBERON_0001007" id="0">
+      <data key="d17">expressed_by</data>
+      <data key="d18">Bgee</data>
+      <data key="d19">35.53923</data>
+      <data key="d20">life cycle</data>
+      <data key="d21">UBERON:0000104</data>
+      <data key="d22">high confidence level</data>
+      <data key="d23">CIO:0000029</data>
+      <data key="d24">expressed_by</data>
+    </edge>
+    <edge source="6323" target="UBERON_0000948" id="0">
+      <data key="d17">expressed_by</data>
+      <data key="d18">Bgee</data>
+      <data key="d19">42.59655</data>
+      <data key="d20">life cycle</data>
+      <data key="d21">UBERON:0000104</data>
+      <data key="d22">high confidence level</data>
+      <data key="d23">CIO:0000029</data>
+      <data key="d24">expressed_by</data>
+    </edge>
+    <edge source="6323" target="UBERON_0005057" id="0">
+      <data key="d17">expressed_by</data>
+      <data key="d18">Bgee</data>
+      <data key="d19">31.80543</data>
+      <data key="d20">life cycle</data>
+      <data key="d21">UBERON:0000104</data>
+      <data key="d22">medium confidence level</data>
+      <data key="d23">CIO:0000030</data>
+      <data key="d24">expressed_by</data>
+    </edge>
+    <edge source="6323" target="UBERON_0002113" id="0">
+      <data key="d17">expressed_by</data>
+      <data key="d18">Bgee</data>
+      <data key="d19">44.07006</data>
+      <data key="d20">life cycle</data>
+      <data key="d21">UBERON:0000104</data>
+      <data key="d22">high confidence level</data>
+      <data key="d23">CIO:0000029</data>
+      <data key="d24">expressed_by</data>
+    </edge>
+    <edge source="6323" target="UBERON_0002107" id="0">
+      <data key="d17">expressed_by</data>
+      <data key="d18">Bgee</data>
+      <data key="d19">42.38668</data>
+      <data key="d20">life cycle</data>
+      <data key="d21">UBERON:0000104</data>
+      <data key="d22">high confidence level</data>
+      <data key="d23">CIO:0000029</data>
+      <data key="d24">expressed_by</data>
+    </edge>
+    <edge source="6323" target="UBERON_0002048" id="0">
+      <data key="d17">expressed_by</data>
+      <data key="d18">Bgee</data>
+      <data key="d19">65.17584</data>
+      <data key="d20">life cycle</data>
+      <data key="d21">UBERON:0000104</data>
+      <data key="d22">high confidence level</data>
+      <data key="d23">CIO:0000029</data>
+      <data key="d24">expressed_by</data>
+    </edge>
+    <edge source="6323" target="UBERON_0001016" id="0">
+      <data key="d17">expressed_by</data>
+      <data key="d18">Bgee</data>
+      <data key="d19">74.09543999999998</data>
+      <data key="d20">life cycle</data>
+      <data key="d21">UBERON:0000104</data>
+      <data key="d22">high confidence level</data>
+      <data key="d23">CIO:0000029</data>
+      <data key="d24">expressed_by</data>
+    </edge>
+    <edge source="6323" target="UBERON_0001264" id="0">
+      <data key="d17">expressed_by</data>
+      <data key="d18">Bgee</data>
+      <data key="d19">37.79796</data>
+      <data key="d20">life cycle</data>
+      <data key="d21">UBERON:0000104</data>
+      <data key="d22">medium confidence level</data>
+      <data key="d23">CIO:0000030</data>
+      <data key="d24">expressed_by</data>
+    </edge>
+    <edge source="6323" target="UBERON_0001987" id="0">
+      <data key="d17">expressed_by</data>
+      <data key="d18">Bgee</data>
+      <data key="d19">43.05548</data>
+      <data key="d20">life cycle</data>
+      <data key="d21">UBERON:0000104</data>
+      <data key="d22">high confidence level</data>
+      <data key="d23">CIO:0000029</data>
+      <data key="d24">expressed_by</data>
+    </edge>
+    <edge source="6323" target="UBERON_0000990" id="0">
+      <data key="d17">expressed_by</data>
+      <data key="d18">Bgee</data>
+      <data key="d19">35.72532</data>
+      <data key="d20">life cycle</data>
+      <data key="d21">UBERON:0000104</data>
+      <data key="d22">high confidence level</data>
+      <data key="d23">CIO:0000029</data>
+      <data key="d24">expressed_by</data>
+    </edge>
+    <edge source="6323" target="UBERON_0001004" id="0">
+      <data key="d17">expressed_by</data>
+      <data key="d18">Bgee</data>
+      <data key="d19">53.96731</data>
+      <data key="d20">life cycle</data>
+      <data key="d21">UBERON:0000104</data>
+      <data key="d22">high confidence level</data>
+      <data key="d23">CIO:0000029</data>
+      <data key="d24">expressed_by</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0751122" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">1.0</data>
+      <data key="d26">0.9789473684210527</data>
+      <data key="d27">Definitive</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C3502809" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">1.0</data>
+      <data key="d26">0.9622641509433962</data>
+      <data key="d27">Definitive</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0014544" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">1.0</data>
+      <data key="d26">0.9522546419098143</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0009952" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">1.0</data>
+      <data key="d26">0.9242424242424242</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C1858673" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.95</data>
+      <data key="d26">1.0</data>
+      <data key="d27">Definitive</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0036572" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.95</data>
+      <data key="d26">0.9066666666666666</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C1864987" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.9</data>
+      <data key="d26">1.0</data>
+      <data key="d27">Strong</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C5779964" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.85</data>
+      <data key="d26">0.9971509971509972</data>
+      <data key="d27">Definitive</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0338484" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.85</data>
+      <data key="d26">0.9591836734693877</data>
+      <data key="d27">Moderate</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C1510586" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.85</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0014550" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.8</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0543888" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.8</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0270862" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.8</data>
+      <data key="d26">0.9473684210526315</data>
+      <data key="d27">Supportive</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C1535926" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.8</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0238111" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.75</data>
+      <data key="d26">1.0</data>
+      <data key="d27">Supportive</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C5543353" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.7</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C3714756" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.7</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0557874" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.7</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0004352" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.7</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0494475" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.7</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C4316903" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.7</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C4518639" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.65</data>
+      <data key="d26">1.0</data>
+      <data key="d27">Supportive</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0751495" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.65</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0393702" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.65</data>
+      <data key="d26">0.5</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0026650" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.65</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0037769" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.65</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0393706" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.6</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0003886" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.6</data>
+      <data key="d26">1.0</data>
+      <data key="d27">Moderate</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C2349453" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.6</data>
+      <data key="d26">1.0</data>
+      <data key="d27">Supportive</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0014548" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.6</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0038644" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.6</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C4551563" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.55</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C3496069" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.55</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0025362" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.55</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C3463992" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.5</data>
+      <data key="d26">1.0</data>
+      <data key="d27">Definitive</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0043094" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.5</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0376532" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.5</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C1306587" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.5</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0270834" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.45</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0028754" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.45</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C2751756" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0751651" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C5568766" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0270824" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C1859368" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0265210" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0409355" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0332878" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0409354" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C4551485" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C1851897" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C2349454" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d26">1.0</data>
+      <data key="d27">Supportive</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C2349449" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d26">1.0</data>
+      <data key="d27">Supportive</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C5680057" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d26">1.0</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C3827273" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C0026106" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C5193113" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="UMLS:C1858672" id="0">
+      <data key="d17">associated_with</data>
+      <data key="d18">DISGENET</data>
+      <data key="d25">0.4</data>
+      <data key="d24">associated_with</data>
+    </edge>
+    <edge source="6323" target="Reactome:R-HSA-5576892" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="Reactome:R-HSA-445095" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0086002" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0006814" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0005886" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0005248" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0030018" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0001508" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0005216" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0086010" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0050966" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0030424" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0099508" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0033268" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0001518" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0016020" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0014704" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0005261" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0030315" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0006811" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0043025" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0035725" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0099505" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0034706" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0055085" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="GO:0043194" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">OpenTargets</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="WP:WP5598" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">WikiPathways</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="WP:WP5200" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">WikiPathways</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="WP:WP4312" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">WikiPathways</data>
+      <data key="d24">part_of</data>
+    </edge>
+    <edge source="6323" target="NCBIGene:6323" id="0">
+      <data key="d17">part_of</data>
+      <data key="d18">WikiPathways</data>
+      <data key="d24">part_of</data>
+      <data key="d28">Conversion</data>
+      <data key="d29">nan</data>
+    </edge>
+    <edge source="6323" target="NCBIGene:6323" id="1">
+      <data key="d17">part_of</data>
+      <data key="d18">WikiPathways</data>
+      <data key="d24">part_of</data>
+      <data key="d28">DirectedInteraction</data>
+      <data key="d29">nan</data>
+    </edge>
+    <edge source="6323" target="NCBIGene:6323" id="2">
+      <data key="d17">part_of</data>
+      <data key="d18">WikiPathways</data>
+      <data key="d24">part_of</data>
+      <data key="d28">Interaction</data>
+      <data key="d29">nan</data>
+    </edge>
+  </graph>
+</graphml>
